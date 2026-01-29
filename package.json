@@ -1,0 +1,15 @@
+{
+  "name": "playwright-loop-evaluation",
+  "version": "1.0.0",
+  "description": "Data-driven Playwright test suite for Loop Technical Evaluation",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
